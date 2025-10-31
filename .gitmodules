@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Mineokah8/nosanaagent102-frontend
+[submodule "web"]
+	path = web
+	url = https://github.com/Mineokah8/nosanaagent102-web
